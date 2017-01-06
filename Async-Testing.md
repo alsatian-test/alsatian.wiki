@@ -8,11 +8,8 @@ export class ExampleTestFixture {
 
   @AsyncTest()
   public async asyncTest() {
-
-    return new Promise((resolve, reject) => {
-      const result = await somethingToHappen();
-      Expect(result).toBe(1);
-    });
+    const result = await somethingToHappen();
+    Expect(result).toBe(1);
   }
 }
 ```
