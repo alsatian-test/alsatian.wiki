@@ -15,10 +15,11 @@ export class ExampleTestFixture {
     });
   }
 }
+```
 
 If you for whatever reason can't use the async/await syntax you can return a promise instead and everything will work fine.
 
-``````typescript
+```typescript
 import { Expect, AsyncTest, TestFixture } from "alsatian";
 
 @TestFixture("Example Test Fixture")
