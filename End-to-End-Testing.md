@@ -21,9 +21,9 @@ export default class AlsatianWikiEndToEndTests {
     @AsyncSetup
     private async _goToWiki() {
         if (!this._driver) {
-            this._driver = new Builder().
-                withCapabilities(Capabilities.chrome()).
-                build();
+            this._driver = new Builder()
+                .withCapabilities(Capabilities.chrome())
+                .build();
 
             await this._driver.get("https://github.com/alsatian-test/alsatian/wiki");
         }
@@ -31,7 +31,9 @@ export default class AlsatianWikiEndToEndTests {
 
     @AsyncTest("page title is Home")
     public async correctTitle() {
-        const title = await this._driver.findElement(By.className("gh-header-title")).getText();
+        const title = await this._driver
+                                .findElement(By.className("gh-header-title"))
+                                .getText();
 
         Expect(title).toBe("Home");
     }
