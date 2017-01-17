@@ -6,6 +6,8 @@
 npm install selenium-webdriver @types/selenium-webdriver --save-dev
 ```
 
+### Browser drivers
+
 ## Usage
 
 ```typescript
