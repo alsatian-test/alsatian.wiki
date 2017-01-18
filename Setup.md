@@ -1,11 +1,11 @@
+## Use with JavaScript
+
 Good news everybody, we're on NPM.
 ```
 npm install alsatian
 ```
 
-## Use with JavaScript
-
-If you're using JavaScript, no worries you can still use Alsatian with Babel. Currently there is no official support for decorators (see [babel issue](https://github.com/babel/babel#2645)) but you can use a plugin!
+Alsatian's power is partly in the use of decorators which currently has no official Babel support for decorators (see [babel issue](https://github.com/babel/babel#2645)) but you can use a plugin!
 
 Add `transform-decorators-legacy` plugin
 
