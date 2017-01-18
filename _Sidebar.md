@@ -1,7 +1,7 @@
-# Setup
+## Setup
 
 [TypeScript](setup/typescript)
 
-# Usage
+## Usage
 
-# Advanced Usage
+## Advanced Usage
