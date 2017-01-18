@@ -23,4 +23,4 @@ Then update your `.babelrc`
 }
 ```
 
-You should now be able to use Alsatian decorators as in all the examples below, Hooray!
+You should now be able to use Alsatian decorators as in all the examples, Hooray!
