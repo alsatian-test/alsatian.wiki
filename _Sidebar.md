@@ -1,6 +1,7 @@
 ## Setup
 
-[TypeScript](setup/typescript)
+[TypeScript](typescript-setup)
+[JavaScript](javascript-setup)
 
 ## Usage
 
