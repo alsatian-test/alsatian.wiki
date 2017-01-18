@@ -15,7 +15,7 @@ npm install babel-plugin-transform-decorators-legacy --save-dev
 
 Then update your `.babelrc`
 
-```json
+```
 {
   ...
   "plugins": ["transform-decorators-legacy"]
