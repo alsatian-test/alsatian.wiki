@@ -6,10 +6,13 @@ You'll need TypeScript 2.0 or greater to use Alsatian so go ahead and install it
 npm install typescript --save-dev
 ```
 
-Good news everybody, we're on NPM.
+Now for installing alsatian it's simple, we're on NPM
+
 ```
 npm install alsatian --save-dev
 ```
+
+And you're done! :)
 
 ## Targeting ES5 or ES3?
 
