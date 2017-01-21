@@ -1,5 +1,3 @@
-## Use with TypeScript
-
 You'll need TypeScript 2.0 or greater to use Alsatian so go ahead and install it!
 
 ```
