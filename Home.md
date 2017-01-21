@@ -2,4 +2,4 @@
 
 Welcome to the alsatian wiki!
 
-Alsatian is awesome and easy to get started, checkout the guides for [TypeScript](/typescript-setup) and [JavaScript](/javascript-setup)
+Alsatian is awesome and easy to get started, checkout the guides for [TypeScript](typescript-setup) and [JavaScript](javascript-setup)
