@@ -5,6 +5,7 @@
 
 ## Usage
 
+* [Test Structure](test-structure)
 * [Matchers](matcher)
 * [Running code pre and post test](pre-and-post-test)
 * [Ignoring Tests](ignoring-tests)
