@@ -7,6 +7,7 @@
 
 * [Test Structure](test-structure)
 * [Matchers](matcher)
+* [Spying](spying)
 * [Running code pre and post test](pre-and-post-test)
 * [Ignoring Tests](ignoring-tests)
 * [Focusing Tests](focusing-tests)
