@@ -2,6 +2,7 @@
 
 * [TypeScript](typescript-setup)
 * [JavaScript](javascript-setup)
+* [Running](running-tests)
 
 ## Usage
 
