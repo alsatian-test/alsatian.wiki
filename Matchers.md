@@ -98,4 +98,4 @@ Check whether a function throws a specific error with a given message
 
 ```typescript
 Expect(() => throw new TypeError("things went wrong")).toThrowError(TypeError, "things went wrong");
-Expect(() => throw new Error("some error we don't care about")).not.toThrow(TypeError, "super nasty error");
+Expect(() => throw new Error("some error we don't care about")).not.toThrowError(TypeError, "super nasty error");
