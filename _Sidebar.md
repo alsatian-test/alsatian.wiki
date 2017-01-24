@@ -7,7 +7,7 @@
 ## Usage
 
 * [Test Structure](test-structure)
-* [Matchers](matcher)
+* [Matchers](matchers)
 * [Spying](spying)
 * [Running code pre and post test](pre-and-post-test)
 * [Ignoring Tests](ignoring-tests)
