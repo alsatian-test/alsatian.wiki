@@ -4,6 +4,19 @@ You'll need TypeScript 2.0 or greater to use Alsatian so go ahead and install it
 npm install typescript --save-dev
 ```
 
+Add you're `tsconfig.json` more info on creating this [here]() and ensure it contains the `experimentalDecorators` flag set to true.
+
+```
+{
+   "compilerOptions": {
+      ...
+      "experimentalDecorators": true,
+      ...
+   }
+   ...
+}
+```
+
 Now for installing alsatian it's simple, we're on NPM
 
 ```
