@@ -4,7 +4,17 @@ Setting up test coverage can give you great insights into how well tested your a
 
 First off you'll need to do a bit of setup
 
-Assuming you have a `unit-tests` npm script with something like `alsatian "./**/*.spec.js"` then all you should need to do is add the following to check the coverage of your unit tests ```nyc --reporter=lcov --reporter=html npm run unit-tests && nyc report```
+Assuming you have a `unit-tests` npm script with something like `alsatian "./**/*.spec.js"` then all you should need to do is add the following to check the coverage of your unit tests `nyc --reporter=lcov --reporter=html npm run unit-tests && nyc report`
+
+Package.json
+```json
+{
+   "scripts": {
+      "unit-tests": "alsatian \"./**/*.spec.js\""
+      "check-coverage": "nyc --reporter=lcov --reporter=html npm run unit-tests && nyc report"
+   }
+}
+```
 
 ## Breaking it down
 
