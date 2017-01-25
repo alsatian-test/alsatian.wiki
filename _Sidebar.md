@@ -24,4 +24,4 @@
 
 ## Testing Tools
 
-* [NYC](checking-test-coverage-with-nyc)
+* [NYC](check-test-coverage-with-nyc)
