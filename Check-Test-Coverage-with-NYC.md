@@ -6,7 +6,7 @@ First off you'll need to do a bit of setup
 
 Assuming you have a `unit-tests` npm script with something like `alsatian "./**/*.spec.js"` then all you should need to do is add the following to check the coverage of your unit tests `nyc --reporter=lcov --reporter=html npm run unit-tests && nyc report`
 
-*package.json*
+*example package.json*
 ```json
 {
    "scripts": {
