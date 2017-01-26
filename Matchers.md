@@ -9,7 +9,7 @@ Expect(1 + 1).toBe(2);
 Expect(1 + 1).not.toBe(3);
 ```
 
-#### toEqual
+## toEqual
 
 Next we can check if it's pretty much the same actual == expected
 
@@ -18,7 +18,7 @@ Expect("1").toEqual(1);
 Expect(1 + 1).not.toEqual("3");
 ```
 
-#### toMatch
+## toMatch
 
 Now a cheeky little regular expression if you don't mind
 
@@ -27,7 +27,7 @@ Expect("something").toMatch(/some/);
 Expect("another thing").not.toMatch(/something/);
 ```
 
-#### toBeDefined
+## toBeDefined
 
 Is it there or not? actual !== undefined
 
@@ -36,7 +36,7 @@ Expect("something").toBeDefined();
 Expect(undefined).not.toBeDefined();
 ```
 
-#### toBeNull
+## toBeNull
 
 Is it something or not? actual === null
 
@@ -45,7 +45,7 @@ Expect(null).toBeNull();
 Expect("something").not.toBeNull();
 ```
 
-#### toBeTruthy
+## toBeTruthy
 
 Is it trueish? actual == trueish
 
@@ -54,7 +54,7 @@ Expect(1).toBeTruthy();
 Expect(0).not.toBeTruthy();
 ```
 
-#### toContain
+## toContain
 
 Does the string contain another string or an array contain an item?
 
@@ -65,7 +65,7 @@ Expect("another thing").not.toContain("something");
 Expect([1, 2, 3]).not.toContain(4);
 ```
 
-#### toBeEmpty
+## toBeEmpty
 
 Is an array, string or object empty?
 
@@ -78,7 +78,7 @@ Expect("something").not.toBeEmpty();
 Expect({ a: "property" }).not.toBeEmpty();
 ```
 
-#### toBeGreaterThan
+## toBeGreaterThan
 
 Which one's larger (hopefully the actual)
 
@@ -87,7 +87,7 @@ Expect(2).toBeGreaterThan(1);
 Expect(1).not.toBeGreaterThan(2);
 ```
 
-#### toBeLessThan
+## toBeLessThan
 
 For when you don't want things to get out of control, check it's not too big
 
@@ -96,7 +96,7 @@ Expect(1).toBeLessThan(2);
 Expect(2).not.toBeLessThan(1);
 ```
 
-#### toThrow
+## toThrow
 
 Check whether a function throws an error
 
@@ -105,7 +105,7 @@ Expect(() => throw new Error()).toThrow();
 Expect(() => {}).not.toThrow();
 ```
 
-#### toThrowError
+## toThrowError
 
 Check whether a function throws a specific error with a given message
 
