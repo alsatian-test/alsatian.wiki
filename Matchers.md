@@ -65,6 +65,17 @@ Expect("another thing").not.toContain("something");
 Expect([1, 2, 3]).not.toContain(4);
 ```
 
+#### toBeEmpty
+
+Is an array, string or object empty?
+
+```typescript
+Expect("something").toContain("thing");
+Expect([1, 2, 3]).toContain(2);
+Expect("another thing").not.toContain("something");
+Expect([1, 2, 3]).not.toContain(4);
+```
+
 #### toBeGreaterThan
 
 Which one's larger (hopefully the actual)
