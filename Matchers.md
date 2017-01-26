@@ -70,10 +70,12 @@ Expect([1, 2, 3]).not.toContain(4);
 Is an array, string or object empty?
 
 ```typescript
-Expect("something").toContain("thing");
-Expect([1, 2, 3]).toContain(2);
-Expect("another thing").not.toContain("something");
-Expect([1, 2, 3]).not.toContain(4);
+Expect([]).toBeEmpty();
+Expect("").toBeEmpty();
+Expect({}).toBeEmpty();
+Expect([ "some", "items" ]).not.toBeEmpty();
+Expect("something").not.toBeEmpty();
+Expect({ a: "property" }).not.toBeEmpty();
 ```
 
 #### toBeGreaterThan
