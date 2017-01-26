@@ -1,6 +1,6 @@
 Now you've set up some tests, it's time to check your code is working. Let's start easy.
 
-#### toBe
+## toBe
 
 To be or not to be, that is the question! Simply put this checks whether actual === expected
 
