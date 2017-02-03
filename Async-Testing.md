@@ -6,7 +6,7 @@ import { Expect, AsyncTest, TestFixture } from "alsatian";
 @TestFixture("Example Test Fixture")
 export class ExampleTestFixture {
 
-  @AsyncTest()
+  @AsyncTest("async/await test")
   public async asyncTest() {
     const result = await somethingToHappen();
     Expect(result).toBe(1);
@@ -22,7 +22,7 @@ import { Expect, AsyncTest, TestFixture } from "alsatian";
 @TestFixture("Example Test Fixture")
 export class ExampleTestFixture {
 
-  @AsyncTest()
+  @AsyncTest("async promise test")
   public asyncTest() {
 
     return new Promise((resolve, reject) => {
@@ -44,7 +44,7 @@ import { Expect, AsyncTest, Timeout, TestFixture } from "alsatian";
 @TestFixture("Example Test Fixture")
 export class ExampleTestFixture {
 
-  @AsyncTest()
+  @AsyncTest("async test with different timeout")
   @Timeout(5000) // Alsatian will now wait 5 seconds before failing
   public async asyncTest() {
     const result = await somethingThatTakesAlmostFiveSeconds();
