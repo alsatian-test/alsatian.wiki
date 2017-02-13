@@ -1,7 +1,14 @@
 You can get a function to be run before every function in the fixture using the ```Setup``` decorators
 
 ```typescript
-import { Expect, Test, AsyncSetup, Setup, AsyncSetupFixture, SetupFixture, TestFixture } from "alsatian";
+import { 
+   Expect,
+   Test,
+   AsyncSetup,
+   Setup,
+   AsyncSetupFixture,
+   SetupFixture,
+   TestFixture } from "alsatian";
 
 @TestFixture("Example Test Fixture")
 export class ExampleTestFixture {
@@ -42,7 +49,14 @@ export class ExampleTestFixture {
 You can also run functions after every test has completed using the ```Teardown``` decorators
 
 ```typescript
-import { Expect, Test, AsyncTeardown, Teardown, AsyncTeardownFixture, TeardownFixture, TestFixture } from "alsatian";
+import {
+   Expect,
+   Test,
+   AsyncTeardown,
+   Teardown,
+   AsyncTeardownFixture,
+   TeardownFixture,
+   TestFixture } from "alsatian";
 
 @TestFixture("Example Test Fixture")
 export class ExampleTestFixture {
