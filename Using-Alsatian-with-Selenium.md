@@ -26,7 +26,7 @@ Here's a simple example of an Alsatian Test Fixture that's running some checks o
 
 ```typescript
 import { Builder, By, Capabilities, WebDriver } from "selenium-webdriver";
-import { AsyncTest, AsyncSetup, AsyncTeardown, Expect, TestFixture } from "../../../core/alsatian-core";
+import { AsyncTest, AsyncSetupFixture, AsyncTeardownFixture, Expect, TestFixture } from "../../../core/alsatian-core";
 
 
 @TestFixture("Alsatian Wiki")
@@ -34,7 +34,7 @@ export default class AlsatianWikiEndToEndTests {
 
     private _driver: WebDriver;
 
-    @AsyncSetup
+    @AsyncSetupFixture
     private async _goToWiki() {
         // create a driver if one hasn't yet been created
         this._driver = new Builder()
@@ -45,7 +45,7 @@ export default class AlsatianWikiEndToEndTests {
         await this._driver.get("https://github.com/alsatian-test/alsatian/wiki");
     }
 
-    @AsyncTeardown
+    @AsyncTeardownFixture
     private async _tidyUp() {
         // quit the browser so it's not hanging about
         this._driver.quit();
