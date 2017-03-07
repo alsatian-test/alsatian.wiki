@@ -23,11 +23,40 @@ Expect(some.function).toHaveBeenCalled();
 Expect(some.function).toHaveBeenCalledWith(this, "and that");
 ```
 
-... or any arguments ...
+... you can match arguments based on certain criteria using the `Any` function ...
 
 ```typescript
-// you can use the Any function to signify an argument can be anything or any specific type
-Expect(some.function).toHaveBeenCalledWith(Any, Any(Number), Any(String));
+import { Any } from "alsatian
+```
+
+... such as type ...
+```typescript
+Expect(some.function).toHaveBeenCalledWith(Any(Number));
+Expect(some.function).toHaveBeenCalledWith(Any(Object));
+Expect(some.function).toHaveBeenCalledWith(Any(YourCustomClass));
+```
+
+... something with a specific property ...
+```typescript
+Expect(some.function).toHaveBeenCalledWith(Any(YourClass).thatMatches("property", "value"));
+```
+
+... something with a selection of properties ...
+```typescript
+Expect(some.function).toHaveBeenCalledWith(Any(YourClass).thatMatches({
+   "propertyOne", "value one",
+   "propertyTwo", "value two"
+}));
+```
+
+... something which matches your own custom delegate function ...
+```typescript
+Expect(some.function).toHaveBeenCalledWith(Any(YourClass).thatMatches((argument) => argument > 42));
+```
+
+... or just anything at all ...
+```typescript
+Expect(some.function).toHaveBeenCalledWith(Any);
 ```
 
 ... or a specific number of times ...
