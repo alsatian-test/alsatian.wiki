@@ -26,7 +26,7 @@ Expect(some.function).toHaveBeenCalledWith(this, "and that");
 ... you can match arguments based on certain criteria using the `Any` function ...
 
 ```typescript
-import { Any } from "alsatian
+import { Any } from "alsatian";
 ```
 
 ... such as type ...
