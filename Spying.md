@@ -70,15 +70,14 @@ SpyOn(some, "function").andReturn(42);
 ... and even return it to how it started
 
 ```typescript
-SpyOn(some, "function");
-
-some.function.restore();
-
-// OR
-
 const spy = SpyOn(some, "function");
 
+// restores the function to it's initial state
 spy.restore();
+
+// you may also access other internal info from the spy
+// for example all the calls are recorded in the below property
+spy.calls;
 ```
 
 #### Creating a spy from thin air
