@@ -35,13 +35,13 @@ node_modules/alsatian/core/running/test-item.d.ts(10,27): error TS2304: Cannot f
 node_modules/alsatian/core/running/test-runner.d.ts(9,46): error TS2304: Cannot find name 'Promise'.
 ```
 
-Fear not though all you need to do is add es2015.promise to your `tsconfig.json` compilerOptions libs
+Fear not though all you need to do is add es2015 to your `tsconfig.json` compilerOptions libs
 
 ```
 {
    "compilerOptions": {
       ...
-      "lib": [ "es2015.promise" ],
+      "lib": [ "es2015" ],
       ...
    }
    ...
