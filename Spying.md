@@ -114,9 +114,9 @@ spy.calls;
 You may want to just create a fake spy property this is easy to do and has all the same functionality as a Spy created through ```SpyOn```
 
 ```typescript
-import { FunctionSpy } from "alsatian";
+import { createFunctionSpy } from "alsatian";
 
-const spy = new FunctionSpy();
+const spy = createFunctionSpy();
 ```
 
 #### Spying on a property
