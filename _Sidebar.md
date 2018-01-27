@@ -6,6 +6,7 @@
 
 ## Usage
 
+* [Running with TS Node](running-with-ts-node)
 * [Test Structure](test-structure)
 * [Matchers](matchers)
 * [Spying](spying)
