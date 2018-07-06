@@ -101,8 +101,12 @@ Expect(2).not.toBeLessThan(1);
 Check whether a function throws an error
 
 ```typescript
-Expect(() => throw new Error()).toThrow();
-Expect(() => {}).not.toThrow();
+Expect(funct).toThrow();
+Expect(func).not.toThrow();
+
+// note async checks must be awaited
+await Expect(asyncFunc).toThrowAsync();
+await Expect(asyncFunc).not.toThrowAsync();
 ```
 
 ## toThrowError
@@ -110,5 +114,9 @@ Expect(() => {}).not.toThrow();
 Check whether a function throws a specific error with a given message
 
 ```typescript
-Expect(() => throw new TypeError("things went wrong")).toThrowError(TypeError, "things went wrong");
-Expect(() => throw new Error("some error we don't care about")).not.toThrowError(TypeError, "super nasty error");
+Expect(func).toThrowError(TypeError, "things went wrong");
+Expect(func).not.toThrowError(TypeError, "super nasty error");
+
+await Expect(asyncFunc).toThrowErrorAsync(TypeError, "things went wrong");
+await Expect(asyncFunc).not.toThrowErrorAsync(TypeError, "super nasty error");
+```
