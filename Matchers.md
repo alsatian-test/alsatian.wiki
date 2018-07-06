@@ -117,6 +117,7 @@ Check whether a function throws a specific error with a given message
 Expect(func).toThrowError(TypeError, "things went wrong");
 Expect(func).not.toThrowError(TypeError, "super nasty error");
 
+// note async checks must be awaited
 await Expect(asyncFunc).toThrowErrorAsync(TypeError, "things went wrong");
 await Expect(asyncFunc).not.toThrowErrorAsync(TypeError, "super nasty error");
 ```
