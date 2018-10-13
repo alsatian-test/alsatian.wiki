@@ -27,3 +27,8 @@
 
 * [NYC](check-test-coverage-with-nyc)
 * [TAP Reporters](using-alsatian-with-tap-reporters)
+
+## Changelog
+
+* [Roadmap](roadmap)
+* [Breaking Changes](breaking-changes)
