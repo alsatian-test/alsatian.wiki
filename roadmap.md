@@ -4,6 +4,10 @@
 
 **Focus:** Remove unnecessary complexity
 
+[Breaking Changes](https://github.com/alsatian-test/alsatian/wiki/Breaking-Changes#v300)
+
+[Migration Guide](https://github.com/alsatian-test/alsatian/wiki/Breaking-Changes#migrating-from-v2xx-to-v3xx)
+
 - [ ] simplify decorators (ignore, focus, test, setup and teardown)
 - [ ] simplify extending Expect
 - [ ] give better output on failing tests
