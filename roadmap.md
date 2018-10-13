@@ -1,5 +1,7 @@
 ## v3.0.0
 
+**Status:** In Progress
+
 **Focus:** Remove unnecessary complexity
 
 - [ ] simplify decorators (ignore, focus, test, setup and teardown)
@@ -11,6 +13,7 @@
 ## v4.0.0
 
 **Status:** Confirming features
+
 **Focus:** Improve debugging experience
 
 - [ ] simplify ts-node setup
