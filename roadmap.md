@@ -11,8 +11,8 @@
 - [ ] simplify decorators (ignore, focus, test, setup and teardown)
 - [ ] simplify extending Expect
 - [ ] give better output on failing tests
-- [ ] add ability to warn users
-- [ ] add ability to view logs
+- [ ] ability to warn users of potential issues
+- [ ] ability for users to create logs
 
 ## v4.0.0
 
