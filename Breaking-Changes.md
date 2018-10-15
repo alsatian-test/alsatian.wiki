@@ -4,7 +4,7 @@
 2. `AsyncTeardown`, `AsyncTeardownFixture` and `TeardownFixture` decorators are now redundant and you should only use `Teardown`
 3. `AsyncTest` decorator is now redundant and you should only use `Test`
 4. `IgnoreTest` and `IgnoreTests` have been replaced with a single decorator `Ignore`
-5. `FocusTest` and `FocusTests` have been replaced with a single decorator `Setup`
+5. `FocusTest` and `FocusTests` have been replaced with a single decorator `Focus`
 6. `Expect` is now extended via the `Expect.extend` 
 
 ### Migrating from v2.x.x to v3.x.x
