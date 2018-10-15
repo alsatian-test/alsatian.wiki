@@ -8,10 +8,10 @@
 
 [Migration Guide](https://github.com/alsatian-test/alsatian/wiki/Breaking-Changes#migrating-from-v2xx-to-v3xx)
 
-- [ ] simplify decorators (ignore, focus, test, setup and teardown)
-- [ ] simplify extending Expect
+- [x] simplify decorators (ignore, focus, test, setup and teardown)
+- [x] simplify extending Expect
 - [ ] give better output on failing tests
-- [ ] ability to warn users of potential issues
+- [x] ability to warn users of potential issues
 - [ ] ability for users to create logs
 
 ## v4.0.0
