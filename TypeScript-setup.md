@@ -23,6 +23,14 @@ Now for installing alsatian it's simple, we're on NPM
 npm install alsatian --save-dev
 ```
 
+Write some tests and run them
+
+
+```
+alsatian "./**/*.spec.ts"
+```
+
+
 And you're done! :)
 
 ## Targeting ES5 or ES3?
