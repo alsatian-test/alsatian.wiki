@@ -4,9 +4,7 @@ You can get a function to be run before every function in the fixture using the 
 import { 
    Expect,
    Test,
-   AsyncSetup,
    Setup,
-   AsyncSetupFixture,
    SetupFixture,
    TestFixture } from "alsatian";
 
@@ -19,7 +17,7 @@ export class ExampleTestFixture {
     // you can use this to do setup that needs to happen only once
   }
   
-  @AsyncSetupFixture
+  @SetupFixture
   public async asyncSetupFixture() {
     // this function will be run asynchronously ONCE before any test has run
     // you can use this to do asynchronous setup that needs to happen only once
@@ -32,7 +30,7 @@ export class ExampleTestFixture {
     // you can use this to do setup that every test will need
   }
 
-  @AsyncSetup
+  @Setup
   public async asyncSetup() {
     // this function will be run asynchronously before EVERY test
     // you can use this to do asynchronous setup every test will need
@@ -52,9 +50,7 @@ You can also run functions after every test has completed using the ```Teardown`
 import {
    Expect,
    Test,
-   AsyncTeardown,
    Teardown,
-   AsyncTeardownFixture,
    TeardownFixture,
    TestFixture } from "alsatian";
 
@@ -67,7 +63,7 @@ export class ExampleTestFixture {
     // you can use this to do teardown that needs to happen only once all tests complete
   }
   
-  @AsyncTeardownFixture
+  @TeardownFixture
   public async asyncTeardownFixture() {
     // this function will be run asynchronously ONCE after any test has run
     // you can use this to do asynchronous teardown that needs to happen only once all tests complete
@@ -80,7 +76,7 @@ export class ExampleTestFixture {
     // you can use this to do teardown that every test will need
   }
 
-  @AsyncTeardown
+  @Teardown
   public async asyncTeardown() {
     // this function will be run asynchronously after EVERY test
     // you can use this to do asynchronous teardown every test will need
