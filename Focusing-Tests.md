@@ -1,13 +1,13 @@
-You can run a single test or select tests using the ```FocusTest``` annotation
+You can run a single test or select tests using the ```Focus``` annotation
 
 ```typescript
-import { Expect, Test, FocusTest, TestFixture } from "alsatian";
+import { Expect, Test, Focus, TestFixture } from "alsatian";
 
 @TestFixture("Example Test Fixture")
 export class ExampleTestFixture {
 
   @Test()
-  @FocusTest
+  @Focus
   public thisTestWillBeRun() {
     Expect(1).toBe(1);
   }
@@ -19,12 +19,12 @@ export class ExampleTestFixture {
 }
 ```
 
-or you can run only tests in this fixture using the ```FocusTests``` annotation
+or you can run only tests in this fixture using the ```Focus``` annotation
 
 ```typescript
-import { Expect, Test, FocusTests, TestFixture } from "alsatian";
+import { Expect, Test, Focus, TestFixture } from "alsatian";
 
-@FocusTests
+@Focus
 @TestFixture("Example Test Fixture")
 export class ExampleTestFixture {
 
