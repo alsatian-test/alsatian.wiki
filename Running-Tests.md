@@ -5,7 +5,7 @@ Alsatian has a CLI for easy use with your package.json or your favourite cli too
 ```
 alsatian [list of globs]
 
-alsatian "./test/**/*.spec.js" "./special-test.js"
+alsatian "./test/**/*.spec.ts" "./special-test.js"
 ```
 
 #### CLI Options
