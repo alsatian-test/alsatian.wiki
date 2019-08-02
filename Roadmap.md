@@ -10,9 +10,9 @@
 
 - [x] simplify decorators (ignore, focus, test, setup and teardown)
 - [x] simplify extending Expect
-- [ ] give better output on failing tests
+- [x] give better output on failing tests
 - [x] ability to warn users of potential issues
-- [ ] ability for users to create logs
+- [x] ability for users to create logs
 
 ## v4.0.0
 
