@@ -17,7 +17,8 @@ You can change how Alsatian runs your tests using the available options
 | --help                    | -h     | Outputs info about how to use the CLI                                        |            
 | --version                 | -v     | Outputs the version of the CLI                                               |            
 | --tap                     | -T     | Will make Alsatian output in TAP format (to be consumed by a TAP reporter)   |             
-| --timeout [number in ms]  | -t     | Sets the maximum time that a test can run for before failing (default 500ms) |
+| --timeout [number in ms]  | -t     | Sets the maximum time that a test can run for before failing (default 500ms) |             
+| ----hide-progress         | -H     | Stops printing progress updates (useful in CI to keep logs clear)            |
 
 ### Node.js
 
